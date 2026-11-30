@@ -1,0 +1,7 @@
+PROBE2 start
+pattern1: xjLbeOcD2fP4GpPGbXfhX4M+BdOcvbakt01+gPDxkFmBx
+pattern2: IuIipqk8hw0WJb+3ScDRo5ArCSUlNjV8iPx
+pattern3: Kgg3CcxSyWG9Q277jRpsh+1O9NuKtgXOdDX
+pattern4: TcmXF8l3f3N/e33thrXRRXvu+5qY1IyIiEz
+b64alpha: ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/
+end
