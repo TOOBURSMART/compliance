@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EU Declaration of Conformity - TOOBUR IDW26</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { background:#eef0f3; }
+  body { font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+         -webkit-text-size-adjust:100%; }
+  .wrap { max-width:860px; margin:0 auto; padding:14px 10px 28px; }
+  .sheet { background:#fff; border-radius:6px; overflow:hidden;
+           box-shadow:0 2px 12px rgba(0,0,0,.10); }
+  img#doc { display:block; width:100%; height:auto; }
+  #tip { text-align:center; color:#8a94a6; font-size:12px; margin-top:10px; }
+  #err { display:none; text-align:center; color:#c0392b; padding:40px 16px; font-size:14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="sheet">
+    <img id="doc" alt="EU Declaration of Conformity - TOOBUR Smart Watch IDW26">
+    <div id="err">Document failed to load. Please check your connection and refresh.</div>
+  </div>
+  <p id="tip">TOOBUR Smart Watch IDW26 &middot; EU Declaration of Conformity</p>
+</div>
+<script>
+var TOTAL = 134;
+function partName(i){
+  var n = (i < 100 ? '0' : '') + (i < 10 ? '0' : '') + i;
+  return 'parts/page.' + n + '.b64';
+}
+function loadAll(){
+  var chain = Promise.resolve('');
+  for (var i = 1; i <= TOTAL; i++) {
+    (function(file){
+      chain = chain.then(function(acc){
+        return fetch(file).then(function(r){
+          if(!r.ok) throw new Error('fetch failed: ' + file);
+          return r.text();
+        }).then(function(t){ return acc + t.trim(); });
+      });
+    })(partName(i));
+  }
+  return chain;
+}
+loadAll().then(function(b64){
+  document.getElementById('doc').src = 'data:image/webp;base64,' + b64;
+}).catch(function(){
+  document.getElementById('err').style.display = 'block';
+});
+</script>
+</body>
+</html>
