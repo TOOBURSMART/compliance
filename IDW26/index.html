@@ -43,6 +43,11 @@ function partFiles(i){
   if (i === 71) {
     return ['parts/page.071a.b64', 'parts/page.071b.b64'];
   }
+  if (i === 97) {
+    return ['parts/page.097a.b64',
+            'parts/page.097p0.b64', 'parts/page.097p1.b64', 'parts/page.097p2.b64',
+            'parts/page.097p3.b64', 'parts/page.097p4.b64', 'parts/page.097p5.b64'];
+  }
   return ['parts/page.' + pad3(i) + '.b64'];
 }
 function fetchText(file){
