@@ -37,6 +37,12 @@ function partFiles(i){
   if (i === 49) {
     return ['parts/page.049a.b64', 'parts/page.049b.b64'];
   }
+  if (i === 69) {
+    return ['parts/page.069a.b64', 'parts/page.069b.b64'];
+  }
+  if (i === 71) {
+    return ['parts/page.071a.b64', 'parts/page.071b.b64'];
+  }
   return ['parts/page.' + pad3(i) + '.b64'];
 }
 function fetchText(file){
