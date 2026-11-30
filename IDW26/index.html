@@ -48,6 +48,9 @@ function partFiles(i){
             'parts/page.097p0.b64', 'parts/page.097p1.b64', 'parts/page.097p2.b64',
             'parts/page.097p3.b64', 'parts/page.097p4.b64', 'parts/page.097p5.b64'];
   }
+  if (i === 128) {
+    return ['parts/page.128a.b64', 'parts/page.128b.b64'];
+  }
   return ['parts/page.' + pad3(i) + '.b64'];
 }
 function fetchText(file){
